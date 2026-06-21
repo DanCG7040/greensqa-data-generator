@@ -1,0 +1,31 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+101,Eva,Villegas,15002837,11,Monterrey,México,Portugués,NaturalPerson
+104,Salvador,Valles,1584878371,37,Chicago,Estados Unidos,Inglés,NaturalPerson
+98,Adriana,Ojeda,888267918,35,Chicago,Estados Unidos,Inglés,NaturalPerson
+103,Octavio,Estévez,60015266132,53,Ciudad de México,México,Portugués,NaturalPerson
+105,Jesús,Montaño,79369522628,50,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+94,Olivia,Zúñiga,712230228,49,Ciudad de México,México,Portugués,NaturalPerson
+102,Emilia,Centeno,7121482635,18,Cali,Colombia,Español,NaturalPerson
+96,Casillas e Hijos,,95219257948,67,New York,Estados Unidos,Inglés,Company
+95,Báez S.L.,,9683650055,11,Río de Janeiro,Brasil,Portugués,Company
+97,Guadalupe,Báez,15112257,15,Cusco,Perú,Quechua,NaturalPerson
+100,Nava, Suárez y Ibarra Asociados,,9157786194,33,Los Angeles,Estados Unidos,Inglés,Company
+99,Miguel,Salazar,3693612235,50,Ibagué,Colombia,Español,NaturalPerson
+114,Catalina,Gamez,2208878887,64,Colonia,Alemania,Alemán,NaturalPerson
+109,Horacio,Pérez,765575452,30,Brasília,Brasil,Portugués,NaturalPerson
+110,Ana María,Báez,5221820023,79,Buenos Aires,Argentina,Italiano,NaturalPerson
+116,Caraballo Garrido S.L.,,99237196798,34,Valparaíso,Chile,Inglés,Company
+112,Lola,Oquendo,18610369,13,Berlín,Alemania,Alemán,NaturalPerson
+113,Villegas S.L.,,98549723321,26,Córdoba,Argentina,Italiano,Company
+106,Lucia,Menchaca,1174519351,66,Valparaíso,Chile,Inglés,NaturalPerson
+107,Andrés,Oquendo,18803625,17,Brasília,Brasil,Portugués,NaturalPerson
+108,Beatriz,Gonzales,415047576,30,Bogotá,Colombia,Español,NaturalPerson
+111,José María,Portillo,1897376879,22,Miami,Estados Unidos,Inglés,NaturalPerson
+117,Yolanda,Valenzuela,4203991388,48,Valparaíso,Chile,Inglés,NaturalPerson
+115,Bernardo,Madrigal,4925617190,74,Berlín,Alemania,Alemán,NaturalPerson
+122,Alanis, Montero y Delao Asociados,,9661959671,62,Monterrey,México,Portugués,Company
+118,Díaz S.L.,,985380802,33,Marsella,Francia,Francés,Company
+119,Jacobo,Valadez,427653913,59,Arequipa,Perú,Quechua,NaturalPerson
+120,Guillen, Gastélum y Carrasco Asociados,,9973170466,64,Chicago,Estados Unidos,Inglés,Company
+123,Salvador,Briones,56959005197,27,Concepción,Chile,Inglés,NaturalPerson
+121,Luis Miguel,Mojica,967795198,28,Roma,Italia,Italiano,NaturalPerson

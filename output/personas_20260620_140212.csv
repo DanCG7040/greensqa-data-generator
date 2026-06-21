@@ -1,0 +1,16 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+25,Patricia,Lara,991818957,63,Cusco,Perú,Quechua,NaturalPerson
+30,Caridad,Madera,55609440317,49,Milán,Italia,Italiano,NaturalPerson
+31,Micaela,Nieto,8182031686,21,Niza,Francia,Francés,NaturalPerson
+33,Pilar,Correa,9011667565,63,Múnich,Alemania,Alemán,NaturalPerson
+35,Ramón,Carrero,58637134540,38,Valparaíso,Chile,Inglés,NaturalPerson
+28,Hugo,Madrid,56633700859,35,Ciudad de México,México,Portugués,NaturalPerson
+26,Pablo,Quintana,640218120,75,Guadalajara,México,Portugués,NaturalPerson
+32,Luis,Corrales,39907365845,68,Río de Janeiro,Brasil,Portugués,NaturalPerson
+27,Becerra Romo e Hijos,,98546702396,26,París,Francia,Francés,Company
+24,Jáquez y Roldán,,9220725186,48,Ciudad de México,México,Portugués,Company
+34,José Emilio,Domínquez,32430595,13,Milán,Italia,Italiano,NaturalPerson
+29,Ramona,Ozuna,386045067,62,Cusco,Perú,Quechua,NaturalPerson
+37,Girón Ortiz S.L.,,93610641248,34,Salvador,Brasil,Portugués,Company
+36,Chacón e Hijos,,984672431,42,Valparaíso,Chile,Inglés,Company
+38,Maricarmen,Romo,954646802,21,Colonia,Alemania,Alemán,NaturalPerson

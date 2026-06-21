@@ -1,0 +1,6 @@
+id,nombre,apellido,documento,edad,ciudadResidencia,paisResidencia,idioma,tipo
+3,Laura,Vega,563280441,37,Guadalajara,México,Portugués,NaturalPerson
+5,Yolanda,Ramírez,639669170,50,Mendoza,Argentina,Italiano,NaturalPerson
+1,Gutiérrez Tórrez Hermanos,,92992785109,16,Berlín,Alemania,Alemán,Company
+4,Contreras, Cadena y Delagarza Asociados,,90670159585,63,Salvador,Brasil,Portugués,Company
+2,María Soledad,Verduzco,126801595,70,Salvador,Brasil,Portugués,NaturalPerson

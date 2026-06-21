@@ -1,0 +1,61 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+654,Patricio,Zarate,3891047488,33,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+656,Enrique,Guardado,3931023085,36,Guadalajara,México,Portugués,NaturalPerson
+653,Marta,Medina,3391506703,52,New York,Estados Unidos,Inglés,NaturalPerson
+650,Lucas,Sierra,5456369411,66,Buenos Aires,Argentina,Italiano,NaturalPerson
+649,Germán,Casárez,985859834,78,Trujillo,Perú,Quechua,NaturalPerson
+655,Mojica y Samaniego,,9359886564,41,Antofagasta,Chile,Inglés,Company
+647,Eduardo,Bustamante,2199115406,71,Cusco,Perú,Quechua,NaturalPerson
+652,Cristian,Aguirre,5065142588,23,Buenos Aires,Argentina,Italiano,NaturalPerson
+648,María Eugenia,Collazo,15016269255,56,Bogotá,Colombia,Español,NaturalPerson
+646,Solís Montaño e Hijos,,9828318057,33,Guadalajara,México,Portugués,Company
+651,Téllez Atencio S.A.,,9817491962,79,Puebla,México,Portugués,Company
+657,Berta,Sisneros,329330350,37,Niza,Francia,Francés,NaturalPerson
+665,Crespo Jasso S.L.,,94135941435,66,Milán,Italia,Italiano,Company
+667,Caraballo y Orta,,9123708466,63,Cusco,Perú,Quechua,Company
+661,Berta,Vallejo,11140469,14,Monterrey,México,Portugués,NaturalPerson
+663,Javier,Cazares,67569688796,42,Puebla,México,Portugués,NaturalPerson
+662,Marcela,Maestas,11538717,15,Roma,Italia,Italiano,NaturalPerson
+668,Clara,Corona,15916195,17,Bogotá,Colombia,Español,NaturalPerson
+669,Gabriela,Arevalo,605182078,54,Berlín,Alemania,Alemán,NaturalPerson
+658,Eloisa,Ávila,94761724153,54,Río de Janeiro,Brasil,Portugués,NaturalPerson
+664,Guadalupe,Calderón,25039731568,62,Lyon,Francia,Francés,NaturalPerson
+660,Bernardo,Véliz,4209715337,25,Hamburgo,Alemania,Alemán,NaturalPerson
+666,Victoria,Perea,198237091,20,Múnich,Alemania,Alemán,NaturalPerson
+659,Castro Galván S.L.,,9914991441,32,París,Francia,Francés,Company
+673,Benito,Alicea,96662723746,23,Salvador,Brasil,Portugués,NaturalPerson
+672,Agosto Mascareñas Hermanos,,9136469855,76,Florencia,Italia,Italiano,Company
+670,Agustín,Armas,54426161123,75,Santiago,Chile,Inglés,NaturalPerson
+671,Lola,Madrid,391621054,20,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+675,Guillermo,Nevárez,37153039301,63,Niza,Francia,Francés,NaturalPerson
+676,Dorotea,Ramón,7235382467,24,Mendoza,Argentina,Italiano,NaturalPerson
+674,Elsa,Rocha,6368179578,34,Arequipa,Perú,Quechua,NaturalPerson
+679,Arias, Fonseca y Valdez Asociados,,959970865,12,Santiago,Chile,Inglés,Company
+678,Mercedes,Barela,43619993377,39,Arequipa,Perú,Quechua,NaturalPerson
+677,Alberto,Monroy,2529569416,31,Buenos Aires,Argentina,Italiano,NaturalPerson
+691,Merino, Rodrígez y Lerma Asociados,,939336573,67,Santiago,Chile,Inglés,Company
+683,María,Montalvo,16165947408,40,París,Francia,Francés,NaturalPerson
+681,Sofia,Rico,480937702,64,Arequipa,Perú,Quechua,NaturalPerson
+680,Hugo,Guzmán,89527719196,64,Trujillo,Perú,Quechua,NaturalPerson
+688,Ramiro,Delrío,202921923,21,Venecia,Italia,Italiano,NaturalPerson
+682,Pulido S.A.,,9209660375,29,Milán,Italia,Italiano,Company
+685,Cristina,Carreón,54074274498,79,Berlín,Alemania,Alemán,NaturalPerson
+684,Juana,Alanis,84614401890,57,Trujillo,Perú,Quechua,NaturalPerson
+686,Ariadna,Valdés,5633843978,72,Chicago,Estados Unidos,Inglés,NaturalPerson
+687,Alfredo,Reyes,55631402889,23,Lima,Perú,Quechua,NaturalPerson
+690,Clemente,Gutiérrez,5755872069,39,Miami,Estados Unidos,Inglés,NaturalPerson
+689,Homero,Barajas,200059654,28,Lima,Perú,Quechua,NaturalPerson
+692,María Cristina,Alaniz,4186027001,51,Roma,Italia,Italiano,NaturalPerson
+699,Virginia,Roybal,32669961516,40,Rosario,Argentina,Italiano,NaturalPerson
+693,Pedraza Meléndez S.A.,,979516300,37,Venecia,Italia,Italiano,Company
+694,Barbara,Olivárez,9063075537,56,New York,Estados Unidos,Inglés,NaturalPerson
+701,Araña Torres S.A.,,913527009,76,Los Angeles,Estados Unidos,Inglés,Company
+697,Llamas y Deleón,,95877371287,58,Múnich,Alemania,Alemán,Company
+695,Luz,Negrón,2692639791,64,Niza,Francia,Francés,NaturalPerson
+696,Gustavo,Sánchez,345944653,54,Santiago,Chile,Inglés,NaturalPerson
+703,Archuleta Frías e Hijos,,9740739891,37,Buenos Aires,Argentina,Italiano,Company
+698,Mayte,Barrera,212789545,21,Rosario,Argentina,Italiano,NaturalPerson
+700,Marco Antonio,Gallardo,406911683,29,Florencia,Italia,Italiano,NaturalPerson
+702,Méndez S.L.,,94948272213,18,Guadalajara,México,Portugués,Company
+705,Irene,Caraballo,18949211,11,Valparaíso,Chile,Inglés,NaturalPerson
+704,Roberto,Rael,15107246,12,Lima,Perú,Quechua,NaturalPerson

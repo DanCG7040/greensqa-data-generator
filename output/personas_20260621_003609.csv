@@ -1,0 +1,6 @@
+id,nombre,apellido,documento,edad,ciudadResidencia,paisResidencia,idioma,tipo
+10,Silvia,Velázquez,2795885765,53,Roma,Italia,Italiano,NaturalPerson
+8,Teodoro,Lebrón,600624591,52,Salvador,Brasil,Portugués,NaturalPerson
+6,Guillermo,Rincón,2949716226,45,Lima,Perú,Quechua,NaturalPerson
+7,Enrique,Espino,65164430466,33,Antofagasta,Chile,Inglés,NaturalPerson
+9,Julio César,García,62816675847,59,París,Francia,Francés,NaturalPerson

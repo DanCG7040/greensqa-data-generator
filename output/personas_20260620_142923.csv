@@ -1,0 +1,41 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+127,Griego, Lira y Apodaca Asociados,,92413425118,55,Puebla,México,Portugués,Company
+134,María Teresa,Bétancourt,12822440,17,Ciudad de México,México,Portugués,NaturalPerson
+131,Blanca,Zamora,6890529794,70,Berlín,Alemania,Alemán,NaturalPerson
+132,Tomás,Quiroz,208941713,47,Guadalajara,México,Portugués,NaturalPerson
+124,Esperanza,Estrada,4166878977,76,Barranquilla,Colombia,Español,NaturalPerson
+133,Víctor,Juárez,18158296,14,Hamburgo,Alemania,Alemán,NaturalPerson
+128,Toro, Hernádez y Laboy Asociados,,939714492,66,Florencia,Italia,Italiano,Company
+135,Guajardo y Perales,,989983529,60,Concepción,Chile,Inglés,Company
+126,Vázquez Bustos S.L.,,9312761145,60,Río de Janeiro,Brasil,Portugués,Company
+129,Urías Hermanos,,9143905025,46,Buenos Aires,Argentina,Italiano,Company
+130,Jesús,Zepeda,86364393691,33,Cali,Colombia,Español,NaturalPerson
+125,Adán,Burgos,632710525,39,Bogotá,Colombia,Español,NaturalPerson
+146,Lemus S.A.,,92021942108,42,Córdoba,Argentina,Italiano,Company
+144,Salvador,Ceja,716742866,66,Múnich,Alemania,Alemán,NaturalPerson
+139,Ramírez e Hijos,,9937743018,78,Brasília,Brasil,Portugués,Company
+136,Adán,Guillen,16714309,11,Lyon,Francia,Francés,NaturalPerson
+137,Pedro,Gurule,7846873526,45,Guadalajara,México,Portugués,NaturalPerson
+138,Jáquez y Laureano,,9117194315,23,Valparaíso,Chile,Inglés,Company
+145,Luis,Leyva,79189001018,41,Lyon,Francia,Francés,NaturalPerson
+140,Rosa,Arellano,48981338357,18,Salvador,Brasil,Portugués,NaturalPerson
+142,Saldaña, Matías y Meza Asociados,,98562720732,64,Guadalajara,México,Portugués,Company
+153,Amalia,Guzmán,45562097113,56,Lyon,Francia,Francés,NaturalPerson
+141,Concepción,Sosa,20907998784,35,Berlín,Alemania,Alemán,NaturalPerson
+143,Mayte,Alfaro,13498063,11,Mendoza,Argentina,Italiano,NaturalPerson
+147,Luisa,Alfaro,84035433925,50,Colonia,Alemania,Alemán,NaturalPerson
+152,Matías y Amador,,97206135303,58,Marsella,Francia,Francés,Company
+150,Jorge,Acuña,3937754314,46,Buenos Aires,Argentina,Italiano,NaturalPerson
+151,Marcos,Peña,149105597,78,Marsella,Francia,Francés,NaturalPerson
+148,Blanca,Araña,114061156,52,Múnich,Alemania,Alemán,NaturalPerson
+155,Enrique,Soto,76625477442,75,Barranquilla,Colombia,Español,NaturalPerson
+149,Gamboa Núñez S.A.,,9500036725,44,Córdoba,Argentina,Italiano,Company
+154,Daniela,González,86093741973,78,Florencia,Italia,Italiano,NaturalPerson
+156,Garrido S.L.,,9467738063,49,Ibagué,Colombia,Español,Company
+157,Vicente,Concepción,608535600,28,Trujillo,Perú,Quechua,NaturalPerson
+163,José Emilio,Meléndez,45177775515,63,Guadalajara,México,Portugués,NaturalPerson
+158,David,Véliz,22300614957,72,Cusco,Perú,Quechua,NaturalPerson
+160,Pedro,Caraballo,10165476219,46,Cali,Colombia,Español,NaturalPerson
+162,Valadez Briones S.A.,,95113112188,57,Salvador,Brasil,Portugués,Company
+159,Enrique,Bahena,9281653097,32,New York,Estados Unidos,Inglés,NaturalPerson
+161,Lebrón e Hijos,,92797842577,69,Lima,Perú,Quechua,Company

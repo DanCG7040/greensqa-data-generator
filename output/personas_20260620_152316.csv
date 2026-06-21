@@ -1,0 +1,46 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+612,Magdalena,Amaya,767652490,61,Múnich,Alemania,Alemán,NaturalPerson
+601,Reynoso y Palacios,,9040348705,64,Hamburgo,Alemania,Alemán,Company
+610,Micaela,Rangel,801875478,22,Arequipa,Perú,Quechua,NaturalPerson
+607,Alfredo,Serrato,6695801388,45,Milán,Italia,Italiano,NaturalPerson
+608,Espinal, Vanegas y Nava Asociados,,94765241884,21,Guadalajara,México,Portugués,Company
+603,Miguel,Guerrero,16115447,13,Córdoba,Argentina,Italiano,NaturalPerson
+604,Elena,Valladares,457672781,64,Concepción,Chile,Inglés,NaturalPerson
+605,Alejandro,Granado,1597819168,57,Mendoza,Argentina,Italiano,NaturalPerson
+602,Gilberto,Gómez,7499216542,62,Córdoba,Argentina,Italiano,NaturalPerson
+611,Germán,Tello,774552747,65,Barranquilla,Colombia,Español,NaturalPerson
+609,Julio César,Briones,74243174697,60,Múnich,Alemania,Alemán,NaturalPerson
+606,César,Solorzano,75765616458,23,Ciudad de México,México,Portugués,NaturalPerson
+614,Arturo,Alvarado,1595570382,54,Antofagasta,Chile,Inglés,NaturalPerson
+616,Adán,Camarillo,93535380685,65,Monterrey,México,Portugués,NaturalPerson
+615,Bernal, Aranda y Godoy Asociados,,938371410,33,Miami,Estados Unidos,Inglés,Company
+617,Julio César,Mota,943833288,21,Miami,Estados Unidos,Inglés,NaturalPerson
+613,Ocampo, Villalpando y Téllez Asociados,,9750054635,33,Bogotá,Colombia,Español,Company
+618,Manuel,Candelaria,7328397208,35,São Paulo,Brasil,Portugués,NaturalPerson
+621,Pineda Niño S.L.,,999824641,72,Medellín,Colombia,Español,Company
+622,Valle e Hijos,,97417700662,71,Rosario,Argentina,Italiano,Company
+625,Victoria,Gómez,9847525573,41,Hamburgo,Alemania,Alemán,NaturalPerson
+620,Alva, Pacheco y Bustamante Asociados,,974675803,45,Rosario,Argentina,Italiano,Company
+619,Raúl,Coronado,1792186291,56,Medellín,Colombia,Español,NaturalPerson
+623,Villa, Alcántar y Acevedo Asociados,,98363209293,12,Córdoba,Argentina,Italiano,Company
+624,Feliciano y Roldán,,9385794844,30,Brasília,Brasil,Portugués,Company
+630,Lorena,Aguirre,2974882444,41,Guadalajara,México,Portugués,NaturalPerson
+629,Óscar,Camacho,768369521,74,Cusco,Perú,Quechua,NaturalPerson
+626,Mojica e Hijos,,95149924453,77,Bogotá,Colombia,Español,Company
+627,Bravo y Garrido,,9276343022,15,Trujillo,Perú,Quechua,Company
+628,Baca Iglesias e Hijos,,91707895528,55,Barranquilla,Colombia,Español,Company
+631,Daniela,Rivero,4675000029,38,Concepción,Chile,Inglés,NaturalPerson
+632,Rodríquez, Arreola y Collado Asociados,,931627776,62,Barranquilla,Colombia,Español,Company
+636,Farías Vera S.A.,,92134751272,63,Valparaíso,Chile,Inglés,Company
+639,Dolores,Baca,8837063895,77,Múnich,Alemania,Alemán,NaturalPerson
+637,Anita,Viera,65243526627,64,Berlín,Alemania,Alemán,NaturalPerson
+635,Amalia,Villaseñor,99583241639,78,Salvador,Brasil,Portugués,NaturalPerson
+638,José María,Fonseca,32676645672,26,Salvador,Brasil,Portugués,NaturalPerson
+634,Nicolás,Lara,19647288,17,Roma,Italia,Italiano,NaturalPerson
+633,Juan,Sedillo,5126612723,46,Colonia,Alemania,Alemán,NaturalPerson
+640,Ríos, Anguiano y Rivas Asociados,,9239472232,77,Múnich,Alemania,Alemán,Company
+641,Márquez S.L.,,987269387,50,Valparaíso,Chile,Inglés,Company
+642,Mercedes,Meléndez,621262243,64,Rosario,Argentina,Italiano,NaturalPerson
+643,Roque S.L.,,9696459470,45,Córdoba,Argentina,Italiano,Company
+644,Delao, Barajas y Barragán Asociados,,9941764262,17,Brasília,Brasil,Portugués,Company
+645,Marcos,Rosas,4536990411,36,Medellín,Colombia,Español,NaturalPerson

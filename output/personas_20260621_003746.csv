@@ -1,0 +1,6 @@
+id,nombre,apellido,documento,edad,ciudadResidencia,paisResidencia,idioma,tipo
+14,Benjamín,Valladares,331664481,34,Colonia,Alemania,Alemán,NaturalPerson
+12,Rafael,Ocasio,16921159,12,New York,Estados Unidos,Inglés,NaturalPerson
+11,Isabela,Hernádez,18211415,15,Rosario,Argentina,Italiano,NaturalPerson
+15,Teodoro,Loya,330093694,53,Ciudad de México,México,Portugués,NaturalPerson
+13,Gerardo,Valentín,264370713,22,París,Francia,Francés,NaturalPerson

@@ -1,0 +1,11 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+8,Roberto,Morales,45359696845,57,Hamburgo,Alemania,Alemán,NaturalPerson
+5,Ramona,Briseño,11703227,17,Concepción,Chile,Inglés,NaturalPerson
+3,Jesús,Benavídez,884471566,50,París,Francia,Francés,NaturalPerson
+4,Hugo,Alba,2185957070,37,Barranquilla,Colombia,Español,NaturalPerson
+9,Eloisa,Palomino,9143534035,61,Bogotá,Colombia,Español,NaturalPerson
+2,Jesús,Rico,382357995,44,Santiago,Chile,Inglés,NaturalPerson
+7,David,Berríos,177983088,52,Florencia,Italia,Italiano,NaturalPerson
+6,Gonzales Carrasco Hermanos,,912928470,76,Ibagué,Colombia,Español,Company
+1,Verduzco Cedillo e Hijos,,950410553,66,Córdoba,Argentina,Italiano,Company
+10,Amalia,Garica,31576640321,46,Puebla,México,Portugués,NaturalPerson

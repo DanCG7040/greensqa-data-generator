@@ -1,0 +1,21 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+13,Ramiro,Quintanilla,57853733364,50,Bogotá,Colombia,Español,NaturalPerson
+7,Longoria Flórez Hermanos,,986228770,45,Cusco,Perú,Quechua,Company
+4,Sarabia e Hijos,,9824152934,62,Lyon,Francia,Francés,Company
+14,Emilio,Zaragoza,7881407018,63,Niza,Francia,Francés,NaturalPerson
+9,Caballero y Santana,,96830331942,73,Salvador,Brasil,Portugués,Company
+22,Joaquín,Quesada,676691549,39,Arequipa,Perú,Quechua,NaturalPerson
+6,Nicolás,Granado,49925952996,61,New York,Estados Unidos,Inglés,NaturalPerson
+5,Raúl,Palomino,82630135,14,Roma,Italia,Italiano,NaturalPerson
+8,Diana,Negrete,34833402574,42,Marsella,Francia,Francés,NaturalPerson
+11,Andrés,Venegas,50500796,16,Brasília,Brasil,Portugués,NaturalPerson
+10,Briones y Lomeli,,91659985369,25,Salvador,Brasil,Portugués,Company
+12,Silvia,Gallegos,28928492230,43,Valparaíso,Chile,Inglés,NaturalPerson
+15,Concepción,Colunga,8539193519,19,Niza,Francia,Francés,NaturalPerson
+23,Rafael,Fajardo,5183719083,50,Córdoba,Argentina,Italiano,NaturalPerson
+19,Carmen,Torres,6616933703,67,Niza,Francia,Francés,NaturalPerson
+18,Adán,Navarrete,19259038,12,Córdoba,Argentina,Italiano,NaturalPerson
+20,María Teresa,Marroquín,741204997,46,Buenos Aires,Argentina,Italiano,NaturalPerson
+21,Marilu,Muro,758531475,64,Lyon,Francia,Francés,NaturalPerson
+17,Luz,Montero,68756754367,59,Berlín,Alemania,Alemán,NaturalPerson
+16,Escobedo y Fernández,,937578523,27,Arequipa,Perú,Quechua,Company

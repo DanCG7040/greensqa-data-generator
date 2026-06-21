@@ -1,0 +1,11 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+43,Jaime,Rosas,595308961,36,Arequipa,Perú,Quechua,NaturalPerson
+44,Víctor,Jaimes,8028251973,22,São Paulo,Brasil,Portugués,NaturalPerson
+47,Gonzalo,Montaño,440969489,25,Mendoza,Argentina,Italiano,NaturalPerson
+39,Pedro,Berríos,18438618440,41,Mendoza,Argentina,Italiano,NaturalPerson
+48,Isabel,Solís,2566554175,65,Trujillo,Perú,Quechua,NaturalPerson
+41,Gerardo,Otero,200229720,26,Roma,Italia,Italiano,NaturalPerson
+40,Alejandro,Márquez,6381070778,39,Berlín,Alemania,Alemán,NaturalPerson
+46,Roybal, Gamez y Godínez Asociados,,9203598363,69,Santiago,Chile,Inglés,Company
+42,Camarillo S.A.,,98944563053,78,Monterrey,México,Portugués,Company
+45,Ernesto,Fuentes,887320630,62,Medellín,Colombia,Español,NaturalPerson

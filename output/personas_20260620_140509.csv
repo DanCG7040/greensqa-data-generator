@@ -1,0 +1,26 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+69,Francisca,Guerra,4945075696,39,Salvador,Brasil,Portugués,NaturalPerson
+74,Alonzo Hermanos,,958974382,47,Lyon,Francia,Francés,Company
+77,Timoteo,Soto,4998611391,29,Concepción,Chile,Inglés,NaturalPerson
+79,Santiago,Gonzales,7034009903,38,Buenos Aires,Argentina,Italiano,NaturalPerson
+76,Roque Hermanos,,98189655904,31,Ciudad de México,México,Portugués,Company
+70,Cristina,Barajas,74893656451,74,Venecia,Italia,Italiano,NaturalPerson
+71,Ana,Candelaria,11379903,16,Mendoza,Argentina,Italiano,NaturalPerson
+72,Maestas S.L.,,983220074,76,Mendoza,Argentina,Italiano,Company
+75,Amalia,Anaya,2960158599,23,Barranquilla,Colombia,Español,NaturalPerson
+73,Carlos,Loera,9473755264,23,Cali,Colombia,Español,NaturalPerson
+80,Mario,Márquez,16737799541,53,Puebla,México,Portugués,NaturalPerson
+78,Ricardo,Camacho,861032156,53,Lyon,Francia,Francés,NaturalPerson
+81,Rubén,Guajardo,7090046415,68,Guadalajara,México,Portugués,NaturalPerson
+83,Pablo,Molina,99303186734,54,Mendoza,Argentina,Italiano,NaturalPerson
+86,Agustín,Quiñones,29848433133,66,Valparaíso,Chile,Inglés,NaturalPerson
+92,Ortiz Hermanos,,94072033971,70,Barranquilla,Colombia,Español,Company
+85,Urrutia S.L.,,98238466165,22,Valparaíso,Chile,Inglés,Company
+91,Lilia,Padrón,5073826958,77,Rosario,Argentina,Italiano,NaturalPerson
+89,Alejandro,Camarillo,117842741,44,Lyon,Francia,Francés,NaturalPerson
+88,Eduardo,Collado,4874288361,73,Córdoba,Argentina,Italiano,NaturalPerson
+84,Rafael,Pineda,993854738,59,Lyon,Francia,Francés,NaturalPerson
+82,Adela,Palomino,703288814,63,Río de Janeiro,Brasil,Portugués,NaturalPerson
+87,María Elena,Jáquez,301631896,38,Berlín,Alemania,Alemán,NaturalPerson
+90,Vélez, Ballesteros y Pérez Asociados,,955830275,28,Valparaíso,Chile,Inglés,Company
+93,Serna, León y Grijalva Asociados,,911927369,30,Puebla,México,Portugués,Company

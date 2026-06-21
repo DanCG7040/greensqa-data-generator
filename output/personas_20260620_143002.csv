@@ -1,0 +1,101 @@
+id,nombre,apellido,documento,edad,ciudad,pais,idioma,tipo
+171,Antonio,Arreola,270525563,38,Trujillo,Perú,Quechua,NaturalPerson
+165,María,Pantoja,9682818954,79,Guadalajara,México,Portugués,NaturalPerson
+174,Barrios y Trejo,,934019246,79,Múnich,Alemania,Alemán,Company
+172,Joaquín,Luevano,2049260041,22,Niza,Francia,Francés,NaturalPerson
+173,Banda Hermanos,,97760895547,54,Lima,Perú,Quechua,Company
+164,Cristobal,Franco,65848832335,20,Salvador,Brasil,Portugués,NaturalPerson
+168,Nevárez e Hijos,,93733446797,70,Florencia,Italia,Italiano,Company
+169,Antonia,Estrada,19556282,15,Ibagué,Colombia,Español,NaturalPerson
+167,Olivárez e Hijos,,93144018986,36,Córdoba,Argentina,Italiano,Company
+175,Germán,Garica,68604571735,23,Colonia,Alemania,Alemán,NaturalPerson
+170,Rolón, Estévez y Fernández Asociados,,9162604691,35,Venecia,Italia,Italiano,Company
+166,Pablo,Vélez,215130411,59,Miami,Estados Unidos,Inglés,NaturalPerson
+177,Carlota,Loera,74426529055,68,Cali,Colombia,Español,NaturalPerson
+181,Nájera y Saavedra,,9685102221,50,Valparaíso,Chile,Inglés,Company
+183,Sara,Véliz,5285740125,73,Roma,Italia,Italiano,NaturalPerson
+180,María Elena,Delacrúz,163871472,61,Milán,Italia,Italiano,NaturalPerson
+186,Jerónimo,Lovato,62248987782,79,Brasília,Brasil,Portugués,NaturalPerson
+182,Inés,Bahena,13448489,13,São Paulo,Brasil,Portugués,NaturalPerson
+178,Norma,Hernandes,19611200131,61,Berlín,Alemania,Alemán,NaturalPerson
+176,Gabriel,Nazario,15582778,14,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+179,Beatriz,Alonzo,8043252704,29,Rosario,Argentina,Italiano,NaturalPerson
+185,Josefina,Fernández,223697209,28,Venecia,Italia,Italiano,NaturalPerson
+187,Bernardo,Ybarra,70334551076,49,Arequipa,Perú,Quechua,NaturalPerson
+184,Mateo,Delgado,18962495,16,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+191,Arredondo Valle Hermanos,,9050717077,13,Chicago,Estados Unidos,Inglés,Company
+189,Hugo,Naranjo,71542113143,61,Trujillo,Perú,Quechua,NaturalPerson
+195,Gregorio,Terán,148360154,44,Concepción,Chile,Inglés,NaturalPerson
+190,Benjamín,Jaime,522627440,19,Niza,Francia,Francés,NaturalPerson
+188,Amalia,Padrón,5664344262,29,París,Francia,Francés,NaturalPerson
+192,Mateo,Macías,67748413331,62,Lyon,Francia,Francés,NaturalPerson
+194,Elvira,Casas,1562049130,27,Venecia,Italia,Italiano,NaturalPerson
+193,Zaragoza y Regalado,,970266528,32,Los Angeles,Estados Unidos,Inglés,Company
+200,Raquel,Arteaga,87928336930,47,Guadalajara,México,Portugués,NaturalPerson
+196,Lucas,Casares,694361353,21,Antofagasta,Chile,Inglés,NaturalPerson
+205,Villanueva y Salcedo,,928054711,62,Roma,Italia,Italiano,Company
+198,Gloria,León,954839701,74,Florencia,Italia,Italiano,NaturalPerson
+197,Abrego S.L.,,994153313,51,Lyon,Francia,Francés,Company
+203,José María,Briones,5536462911,38,Cusco,Perú,Quechua,NaturalPerson
+199,Muñiz Esquibel S.A.,,9007125145,39,Berlín,Alemania,Alemán,Company
+201,Guillermina,Valladares,6252693002,49,Venecia,Italia,Italiano,NaturalPerson
+204,Rodrigo,Chávez,8515601799,24,Córdoba,Argentina,Italiano,NaturalPerson
+207,Verdugo y Salcedo,,9728435138,19,Córdoba,Argentina,Italiano,Company
+202,Sancho,Hernádez,57285458783,63,Arequipa,Perú,Quechua,NaturalPerson
+206,Marcos,Lucio,464909310,27,Trujillo,Perú,Quechua,NaturalPerson
+208,Chávez Pineda S.A.,,9090268854,27,Buenos Aires,Argentina,Italiano,Company
+210,Mayte,Marín,425606995,66,Lima,Perú,Quechua,NaturalPerson
+213,Irene,Alva,3096204764,73,Concepción,Chile,Inglés,NaturalPerson
+214,Reina,Piña,250929505,61,Milán,Italia,Italiano,NaturalPerson
+209,Adán,Montero,4798490208,65,Venecia,Italia,Italiano,NaturalPerson
+217,Centeno, Saiz y Girón Asociados,,9848320622,38,Medellín,Colombia,Español,Company
+211,Horacio,Zelaya,70026759122,19,Arequipa,Perú,Quechua,NaturalPerson
+212,Horacio,Leal,598257470,63,Cusco,Perú,Quechua,NaturalPerson
+216,Mariano,Avilés,1588627832,30,Mendoza,Argentina,Italiano,NaturalPerson
+223,Barajas y Loya,,9930972094,21,Monterrey,México,Portugués,Company
+218,Vigil S.A.,,9916175380,48,Ibagué,Colombia,Español,Company
+215,Alicia,Banda,226847917,75,São Paulo,Brasil,Portugués,NaturalPerson
+221,Patricia,Pizarro,8312558693,70,Ciudad de México,México,Portugués,NaturalPerson
+219,Francisca,Baca,9210404660,77,Niza,Francia,Francés,NaturalPerson
+220,Diego,Carrasquillo,984618607,35,Trujillo,Perú,Quechua,NaturalPerson
+226,Sara,Perales,2003720629,45,Ciudad de México,México,Portugués,NaturalPerson
+222,Deleón Hermanos,,93289567297,26,Niza,Francia,Francés,Company
+224,Salas Varela Hermanos,,904924420,39,Rosario,Argentina,Italiano,Company
+225,Agustín,Jáquez,17583830,13,Chicago,Estados Unidos,Inglés,NaturalPerson
+233,Hernádez, Casas y Lebrón Asociados,,96148147002,19,Brasília,Brasil,Portugués,Company
+227,Ponce Hermanos,,96890471586,24,Los Angeles,Estados Unidos,Inglés,Company
+228,Enrique,Zaragoza,51414425658,22,Bogotá,Colombia,Español,NaturalPerson
+229,Maricarmen,Mascareñas,6580408650,28,Mendoza,Argentina,Italiano,NaturalPerson
+230,Nieto e Hijos,,9270329596,59,Brasília,Brasil,Portugués,Company
+231,Ernesto,Peres,10802228666,76,Trujillo,Perú,Quechua,NaturalPerson
+238,Gustavo,Briones,46860257669,54,Brasília,Brasil,Portugués,NaturalPerson
+232,María Elena,Prieto,604682500,72,Marsella,Francia,Francés,NaturalPerson
+234,Susana,Alonso,98396863638,43,Medellín,Colombia,Español,NaturalPerson
+237,Salvador,Benítez,3294304602,31,Ciudad de México,México,Portugués,NaturalPerson
+235,Daniela,Zelaya,335076060,67,Lima,Perú,Quechua,NaturalPerson
+236,Olivia,Hurtado,2631139900,67,Lyon,Francia,Francés,NaturalPerson
+239,Timoteo,Cepeda,35251334154,48,Río de Janeiro,Brasil,Portugués,NaturalPerson
+240,Jorge Luis,Lebrón,28682142326,24,Concepción,Chile,Inglés,NaturalPerson
+249,Mariano,Roque,11918877,11,Roma,Italia,Italiano,NaturalPerson
+243,César,Ávalos,7223212082,74,Florencia,Italia,Italiano,NaturalPerson
+242,Julia,Arias,445034582,68,Lima,Perú,Quechua,NaturalPerson
+246,Marcela,Maya,81574177513,73,New York,Estados Unidos,Inglés,NaturalPerson
+241,Rosario,Segura,217569270,45,Los Angeles,Estados Unidos,Inglés,NaturalPerson
+244,Gloria,Zambrano,973910171,29,Lima,Perú,Quechua,NaturalPerson
+247,Ríos y Mena,,97345381441,21,Río de Janeiro,Brasil,Portugués,Company
+245,Alicia,Escalante,934778395,34,Berlín,Alemania,Alemán,NaturalPerson
+251,Rebeca,Segura,278283349,26,Mendoza,Argentina,Italiano,NaturalPerson
+248,Raúl,Armendáriz,760497591,58,Puebla,México,Portugués,NaturalPerson
+250,Irene,Caballero,503792114,66,Trujillo,Perú,Quechua,NaturalPerson
+254,Reina,Ceja,266775331,26,Lima,Perú,Quechua,NaturalPerson
+256,Natalia,Vergara,10425530945,48,Salvador,Brasil,Portugués,NaturalPerson
+252,José Emilio,Parra,14731659,17,Florencia,Italia,Italiano,NaturalPerson
+253,Arriaga y Terrazas,,967086232,28,Milán,Italia,Italiano,Company
+255,Ernesto,Ballesteros,8488915047,58,Ciudad de México,México,Portugués,NaturalPerson
+259,Franco Hermanos,,969460252,78,Ciudad de México,México,Portugués,Company
+257,Carrillo y Montenegro,,98566701048,63,Chicago,Estados Unidos,Inglés,Company
+261,Germán,Castañeda,8642948582,68,Cusco,Perú,Quechua,NaturalPerson
+258,Barrientos Hermanos,,975510430,44,Niza,Francia,Francés,Company
+263,Cristina,Alaniz,2036222624,44,Antofagasta,Chile,Inglés,NaturalPerson
+260,Maricarmen,Loera,356600076,54,Ibagué,Colombia,Español,NaturalPerson
+262,Alfredo,Arriaga,776457746,27,Río de Janeiro,Brasil,Portugués,NaturalPerson
